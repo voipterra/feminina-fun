@@ -288,6 +288,65 @@ footer .fbrand{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;
   html{scroll-behavior:auto}
   .btn{transition:none}
 }
+
+/* ===== Playbook landing 18/12/2026: mobile 50+ + beleza editorial ===== */
+:root{--text-body:1.0625rem;--text-sm:.9375rem;--text-lead:1.125rem;--raio:20px}
+body{font-size:var(--text-body);line-height:1.6}
+.ico{width:1.15em;height:1.15em;vertical-align:-.18em;color:var(--rose)}
+.btn{transition:transform .2s cubic-bezier(.22,1,.36,1),background-color .2s cubic-bezier(.22,1,.36,1),box-shadow .2s cubic-bezier(.22,1,.36,1)}
+.fsocial a{transition:background-color .2s cubic-bezier(.22,1,.36,1)}
+.hero{background:linear-gradient(180deg,var(--rosa-fundo) 0%,var(--rosa-suave) 100%)}
+.hero-foto{border-radius:230px 230px 24px 24px;box-shadow:0 0 0 2px var(--dourado),0 24px 48px rgba(58,36,48,.22)}
+.hero h1{letter-spacing:-.01em}
+h2{letter-spacing:-.01em}
+.lead{font-size:var(--text-lead);color:#5C4350}
+.selo{font-size:var(--text-sm)}
+.micro{font-size:var(--text-sm);color:#5C4350}
+.dor{border-radius:20px;box-shadow:0 6px 18px rgba(58,36,48,.07)}
+.passo,.cenario,.tema,.pacote,.compare-card,.inclui{border-radius:20px}
+.passo p,.tema p,.faq details p{font-size:1rem;color:#5C4350}
+.passo h3,.tema h3,.compare-card h3{font-family:'Playfair Display',serif;font-size:1.2rem}
+.pacote .preco{font-size:2.35rem;font-variant-numeric:tabular-nums}
+.pacote .detalhe,.pacote .porfoto{font-size:1rem;color:#5C4350}
+.pacote .porfoto{color:var(--rose-escuro)}
+.pacote .tag{font-size:var(--text-sm)}
+.compare{background:var(--vinho)}
+.compare h2{color:#fff}
+.compare .lead{color:#F3D9DF}
+.compare-card.fun{background:var(--rosa-fundo)}
+.cta-final{border-top:2px solid var(--dourado)}
+.faq summary{display:flex;align-items:center;min-height:52px;font-size:1.05rem}
+.wa-bar{display:none}
+@media (max-width:759px){
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .wrap{padding:0 18px}
+  section{padding:44px 0}
+  .hero{padding:34px 0 44px}
+  .hero h1{font-size:2.45rem}
+  .hero p.sub{font-size:var(--text-lead)}
+  .btn{width:100%;min-height:54px;font-size:1.0625rem;padding:15px 22px}
+  .btn-grande{font-size:1.125rem}
+  .header-in{gap:8px;padding:8px 0}
+  .brand{gap:8px;min-width:0}
+  .brand img{width:38px;height:38px}
+  .brand span{font-size:1.12rem;white-space:nowrap}
+  .btn-header{width:auto;min-height:48px;padding:10px 14px;font-size:.95rem;white-space:nowrap}
+  .hero-foto{max-height:62vh}
+  .hero-foto img{height:100%}
+  .cenario img{height:200px}
+  .cenario figcaption{font-size:var(--text-sm)}
+  .tema img{height:280px}
+  .pacote{padding:28px 22px}
+  .pacote .btn{min-height:54px;font-size:1.0625rem}
+  .wa-float{display:none}
+  .wa-bar{display:flex;align-items:center;justify-content:center;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:70;min-height:56px;padding:14px 20px;border-radius:999px;background:var(--verde);color:#fff;font-weight:800;font-size:1.0625rem;text-decoration:none;box-shadow:0 12px 28px rgba(31,168,85,.45);transition:background-color .2s cubic-bezier(.22,1,.36,1),transform .2s cubic-bezier(.22,1,.36,1)}
+  .wa-bar:active{transform:scale(.98)}
+  footer{font-size:var(--text-sm)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.fsocial a,.wa-bar{transition:none}
+}
 </style>
 <meta name="p:domain_verify" content="f1cea38f13fd335479afee25e28e4369"/>
 </head>
@@ -307,8 +366,8 @@ footer .fbrand{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;
     <div class="wrap hero-grid">
       <div>
         <h1>Você merece se ver <em>deslumbrante</em></h1>
-        <p class="sub">Ensaio fotográfico profissional com inteligência artificial, a partir de uma selfie: <strong>sem fotógrafo, sem estúdio, sem maquiagem, sem sair de casa</strong>. Fotos de capa de revista, direto no seu WhatsApp.</p>
-        <span class="selo">🎂 Aniversário é o tema mais pedido</span>
+        <p class="sub">Ensaio fotográfico profissional com inteligência artificial, a partir de uma selfie. <strong>Fotos de capa de revista, direto no seu WhatsApp.</strong></p>
+        <span class="selo">Aniversário é o tema mais pedido</span>
         <ul class="checks">
           <li>A partir de 1 selfie — você escolhe as poses pelo número</li>
           <li>Sem fotógrafo, sem estúdio, sem sair de casa</li>
@@ -373,7 +432,7 @@ footer .fbrand{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;
       <p class="lead">O resultado é de estúdio. O caminho até ele é que mudou — para muito melhor.</p>
       <div class="compare-grid">
         <div class="compare-card">
-          <h3>📷 Estúdio tradicional</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="14" r="3.5"/></svg> Estúdio tradicional</h3>
           <ul>
             <li>Agendar com dias de antecedência e se deslocar até o estúdio</li>
             <li>Maquiagem, cabelo e produção por sua conta</li>
@@ -382,7 +441,7 @@ footer .fbrand{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;
           </ul>
         </div>
         <div class="compare-card fun">
-          <h3>💗 Feminina.fun</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5C6 16.5 3 13.3 3 9.6A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 9 3.6c0 3.7-3 6.9-9 10.9z"/></svg> Feminina.fun</h3>
           <ul>
             <li>Tudo pelo WhatsApp, sem sair de casa</li>
             <li>Você envia suas fotos pelo celular — a produção é por nossa conta</li>
@@ -402,19 +461,19 @@ footer .fbrand{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;
       <div class="tema-grid">
         <article class="tema">
           <img src="assets/tema-aniv-rosas.webp" alt="Mulher de 50 anos sorrindo ao lado de um número 50 feito de rosas, segurando bolo de aniversário" loading="lazy">
-          <div><h3>🎂 Aniversário</h3><p>O mais pedido: seu dia eternizado em fotos dignas de capa de revista, sem precisar de estúdio.</p></div>
+          <div><h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16"/><path d="M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/><path d="M5 17c1.5 1.2 3 1.2 4.5 0s3-1.2 4.5 0 3 1.2 5 0"/><path d="M12 13v-3"/><path d="M12 7c.8-1 .8-2 0-3-.8 1-.8 2 0 3z"/></svg> Aniversário</h3><p>O mais pedido: seu dia eternizado em fotos dignas de capa de revista, sem precisar de estúdio.</p></div>
         </article>
         <article class="tema">
           <img src="assets/corp45.webp" alt="Ensaio corporativo elegante em estúdio" loading="lazy">
-          <div><h3>💼 Corporativo</h3><p>Credibilidade em cada foto: LinkedIn, currículo e perfil da empresa com qualidade de estúdio real.</p></div>
+          <div><h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg> Corporativo</h3><p>Credibilidade em cada foto: LinkedIn, currículo e perfil da empresa com qualidade de estúdio real.</p></div>
         </article>
         <article class="tema">
           <img src="assets/casal.webp" alt="Ensaio de casal abraçado em estúdio com luzes douradas" loading="lazy">
-          <div><h3>💑 Casal</h3><p>Registre o amor de vocês com fotos românticas e sofisticadas.</p></div>
+          <div><h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5C6 16.5 3 13.3 3 9.6A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 9 3.6c0 3.7-3 6.9-9 10.9z"/></svg> Casal</h3><p>Registre o amor de vocês com fotos românticas e sofisticadas.</p></div>
         </article>
         <article class="tema">
           <img src="assets/tema-natal-novo.webp" alt="Mulher madura elegante em ensaio de Natal, segurando uma caixinha de presente dourada" loading="lazy">
-          <div><h3>🎄 Natal</h3><p>Sua foto de Natal deslumbrante, sem reunir todo mundo em um estúdio — e ainda vira um presente inesquecível.</p></div>
+          <div><h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l4.5 6h-2.7L18 14.5h-3L19 20H5l4-5.5H6L10.2 9H7.5z"/><path d="M12 20v1.5"/></svg> Natal</h3><p>Sua foto de Natal deslumbrante, sem reunir todo mundo em um estúdio — e ainda vira um presente inesquecível.</p></div>
         </article>
       </div>
     </div>
@@ -453,7 +512,7 @@ footer .fbrand{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;
         </article>
 
         <article class="pacote destaque">
-          <span class="tag">⭐ MAIS PEDIDO</span>
+          <span class="tag">MAIS PEDIDO</span>
           <div class="qtd">10 fotos</div>
           <div class="preco">R$ 19,90</div>
           <p class="porfoto">R$ 1,99 por foto</p>
@@ -542,6 +601,9 @@ footer .fbrand{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;
 <a class="wa-float" href="https://wa.me/556282473950?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Ensaio%20Digital%20%F0%9F%93%B8" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.2c1.4.8 3 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2 1 1-3.1-.2-.3a9.7 9.7 0 0 1-1.5-5.2C7.5 10.4 11.3 6.7 16 6.7s8.5 3.7 8.5 8.2S20.7 24.7 16 24.7zm4.7-6.1c-.3-.1-1.5-.8-1.8-.9-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.7-1.5.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.6 11.6 0 0 0 4.5 4.2c1.7.9 2.4 1 3.2.8.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
 </a>
+
+
+<a class="wa-bar" href="https://wa.me/556282473950?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20meu%20Ensaio%20Digital%20%F0%9F%93%B8" target="_blank" rel="noopener">Quero meu ensaio no WhatsApp</a>
 
 <script>
 document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){
